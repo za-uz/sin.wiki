@@ -1,0 +1,1 @@
+Quatrits are a compressed/serialized form of Trits. One Quatrits has a size of one byte (= eight bits), and contains 4 Trits. This means, every Trit is stored in two bits therefore having a value range of [-2,1]. Since we don't really need -2 when
