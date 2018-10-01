@@ -1,8 +1,8 @@
 # SIN Wiki
 
-## [Home]()
+## [Home](./home)
 ## Components
-### [recv](./recv)
-### [chck]()
-### [prst]()
-### [send]()
+### [`recv`](./recv)
+### [`chck`](./chck)
+### [`prst`](./prst)
+### [`send`](./send)
