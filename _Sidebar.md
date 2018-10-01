@@ -9,4 +9,4 @@
 
 ## Concepts
 
-[Quatrits](./quatrits)
+### [Quatrits](./quatrits)
