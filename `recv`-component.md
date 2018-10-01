@@ -1,0 +1,1 @@
+The `recv` component does this and that.
