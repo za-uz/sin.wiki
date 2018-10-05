@@ -13,7 +13,7 @@ undergo the same checks as all other transactions.
 
 For `attachToTangle`, the `rest_api` component is connected to a `pearldiver`
 component. Ideally, this `pearldiver` component runs the computations in
-multiple processes, possibly multiple computers.
+multiple processes, possibly multiple computers or even on FPGAs and ASICs by using [an interface like this](https://gitlab.com/brunoamancio/remotePoW).
 
 ![Kill switch task ventilator and sink](https://raw.githubusercontent.com/booksbyus/zguide/master/images/fig19.png)
 
@@ -22,5 +22,6 @@ The "task" would be to find a nonce so that the transaction hash ends with 14
 workers would be the individual `pearldivers`.
 
 ![Architecture with  REST API](https://svgshare.com/i/8aL.svg)
+![Architecture with interface](https://svgshare.com/i/8cm.svg)
 
 
