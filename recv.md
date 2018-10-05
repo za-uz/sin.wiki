@@ -26,3 +26,12 @@ Basically, all it does is executing the following line of code in a loop:
 push_socket.send(sub_socket.recv())
 ```
 
+In the current version of [sinpy][1], the `recv` component has no control over
+who it gets the transactions from. There is no `is_neighbor(sender)` check to
+make sure the sender is a neighbor. Only the `send` components knows who the
+neighbors are. This means, that **everybody** who knows the `recv` component's
+address can send transactions to it which will be treated like every other
+transaction.
+
+
+[1]: ./sinpy.md
