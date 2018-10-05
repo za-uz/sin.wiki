@@ -63,7 +63,7 @@ The base implementation of SIN has only 4 components:
 
 They are connected to each other via ØMQ like this:
 
-![](./images/architecture.svg)
+![](https://svgshare.com/i/8by.svg)
 
 The REQ, REP, PUB, SUB, etc. represent ØMQ socket types. The sockets that have
 a dot on their side of the line [`bind()`][9] the ones without a dot on their side
