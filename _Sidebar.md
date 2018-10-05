@@ -6,6 +6,7 @@
 [`chck`](./chck)
 [`prst`](./prst)
 [`send`](./send)
+[`rest_api`](./rest_api)
 
 ## Concepts
 

@@ -22,3 +22,4 @@ The "task" would be to find a nonce so that the transaction hash ends with 14
 workers would be the individual `pearldivers`.
 
 ![Architecture with  REST API](./images/rest_api_architecture)
+
