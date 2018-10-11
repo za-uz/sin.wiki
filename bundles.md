@@ -1,7 +1,7 @@
 # Bundle Handling
 
 There are a few approaches how bundle handling could be implemented. I decided
-for this approach:
+to use this approach:
 
 ![](https://imgur.com/QMLgNxl.png)
 
