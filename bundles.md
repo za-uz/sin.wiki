@@ -1,8 +1,5 @@
 # Bundle Handling
 
-There are a few approaches how bundle handling could be implemented. I decided
-to use this approach:
-
 ![](https://imgur.com/QMLgNxl.png)
 
 All transactions sent out by [`send`][1] are received by a new component
